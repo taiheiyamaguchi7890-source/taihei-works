@@ -65,3 +65,25 @@
 }
 .mihon .h2{margin-bottom:28px}
 .ft__nav a{white-space:nowrap}
+
+/* 2026-12-03b 業種別ページ（工務店・整体サロン・飲食）で追加 */
+.phero__cap{margin-top:14px;padding-left:28%;font-size:var(--fs-xs);color:var(--c-sub);text-align:right}
+.smp{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center}
+.smp__pic{margin:0}
+.smp__pic img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 24px 50px rgba(14,42,82,.12)}
+.smp__body p{margin:0 0 18px}
+.smp__note{font-size:var(--fs-xs);color:var(--c-sub)}
+.tones{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:36px 0 22px;padding:0;list-style:none}
+.tones a{display:block;text-decoration:none;color:var(--c-navy)}
+.tones img{display:block;width:100%;height:auto;aspect-ratio:480/700;object-fit:cover;object-position:top;border-radius:10px;box-shadow:0 18px 36px rgba(14,42,82,.12);transition:transform var(--t-hover)}
+.tones a:hover img{transform:translateY(-4px)}
+.tones span{display:flex;gap:6px;justify-content:center;margin-top:14px;font:700 17px/1.6 var(--font-head)}
+.wk__solo{max-width:calc(760px + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter)}
+.svc__ind{display:flex;flex-wrap:wrap;gap:8px 22px;margin:4px 0 0;padding:0;list-style:none}
+.svc__ind small{display:block;width:100%;font-size:var(--fs-xs);color:var(--c-sub)}
+@media (max-width:767px){
+  .phero__cap{padding-left:0;text-align:left}
+  .smp{grid-template-columns:1fr;gap:28px}
+  .tones{gap:12px}
+  .tones span{font-size:14px}
+}
