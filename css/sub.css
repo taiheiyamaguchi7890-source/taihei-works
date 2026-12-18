@@ -87,3 +87,6 @@
   .tones{gap:12px}
   .tones span{font-size:14px}
 }
+
+/* 2026-12-18 スマホでフッターのリンクが画面の外にはみ出すのを直す */
+@media (max-width:767px){.ft__nav a{white-space:normal}}
